@@ -1,0 +1,739 @@
+<!DOCTYPE html><html lang="uz"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yangi a&#39;zo qo&#39;shish — Pulse Arena</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8fa65e80d6ac4f2a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-56 shrink-0 min-h-screen bg-light-surface-container-lowest flex flex-col justify-between p-gutter-md shadow-[4px_0_24px_-8px_rgba(26,27,35,0.05)]">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand -->
+        <div class="flex items-center gap-gutter-sm px-2 pt-1">
+          <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fitness_center</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pulse Arena</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Kassa va boshqaruv</span>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav aria-label="Asosiy menyu" class="flex flex-col gap-1.5">
+          <a href="../membership-payments-status/MembershipPaymentsStatus.html#tolovlar" class="w-full flex items-center justify-between gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change text-left">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">To&#39;lovlar holati</span>
+            </span>
+          </a>
+          <a href="../membership-payments-status/MembershipPaymentsStatus.html#azolar" class="w-full flex items-center justify-between gap-gutter-sm px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change text-left">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">group</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">A&#39;zolar bazasi</span>
+            </span>
+            <span id="sidebar-member-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-on-surface-variant px-2 py-0.5 font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-lg flex flex-col gap-gutter-lg max-w-[1440px]">
+
+      <!-- Contextual Header -->
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../membership-payments-status/MembershipPaymentsStatus.html" aria-label="To&#39;lovlar holatiga qaytish" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-[0_4px_20px_-4px_rgba(26,27,35,0.06)] hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Yangi a&#39;zo qo&#39;shish</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Klub a&#39;zosini ro&#39;yxatga olish va birinchi oylik obunani rasmiylashtirish</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Split: Registration Form (8 cols) + Live Summary (4 cols) -->
+      <form id="register-member-form" novalidate class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-start">
+
+        <!-- Left 8 Columns: Form Sections -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md min-w-0">
+
+          <!-- Section 1: Shaxsiy ma'lumotlar -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_4px_20px_-4px_rgba(26,27,35,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary inline-flex items-center justify-center font-label text-label-md">1</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Shaxsiy ma&#39;lumotlar</h2>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Majburiy maydonlar</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">To&#39;liq ism-familiya</span>
+                <input id="member-name-input" type="text" required placeholder="Ism va familiyani kiriting" class="w-full px-4 py-2.5 rounded-md bg-light-surface-container-low border-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Telefon raqami</span>
+                <input id="member-phone-input" type="tel" required placeholder="+998 90 123-45-67" class="w-full px-4 py-2.5 rounded-md bg-light-surface-container-low border-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary tabular-nums">
+              </label>
+
+              <div class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Jinsi</span>
+                <div class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low p-1 rounded-full">
+                  <button type="button" data-gender="Erkak" class="gender-btn rounded-full py-2 font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md">Erkak</span>
+                  </button>
+                  <button type="button" data-gender="Ayol" class="gender-btn rounded-full py-2 font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                    <span data-design-text-token="label-md">Ayol</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 2: To'lov summasi -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_4px_20px_-4px_rgba(26,27,35,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary inline-flex items-center justify-center font-label text-label-md">2</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">To&#39;lov summasi</h2>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">1 oylik obuna</span>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="member-amount-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">To&#39;lov summasi</label>
+              <div class="relative flex items-center rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-[inset_0_1px_2px_rgba(26,27,35,0.04)] focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary/20 transition-all">
+                <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant pl-4 shrink-0" aria-hidden="true">payments</span>
+                <input id="member-amount-input" type="text" required inputmode="numeric" autocomplete="off" placeholder="0" class="w-full bg-transparent border-0 px-3 py-3 font-headline text-headline-md text-light-on-surface placeholder:text-light-outline focus:ring-0 focus:outline-none tabular-nums">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant border-l border-light-outline-variant/60 pl-3.5 pr-4 py-1 shrink-0">so&#39;m</span>
+              </div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Masalan: 450 000</p>
+            </div>
+          </section>
+
+          <!-- Section 3: Boshlanish sanasi -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_4px_20px_-4px_rgba(26,27,35,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary inline-flex items-center justify-center font-label text-label-md">3</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Boshlanish sanasi</h2>
+            </div>
+
+            <div class="max-w-sm">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Obuna boshlanish sanasi</span>
+                <input id="start-date-input" type="date" required value="2026-12-20" class="w-full px-4 py-2.5 rounded-md bg-light-surface-container-low border-0 font-body text-body-md text-light-on-surface focus:ring-2 focus:ring-light-primary tabular-nums">
+              </label>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right 4 Columns: Live Registration Summary -->
+        <aside class="lg:col-span-4 min-w-0">
+          <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_4px_20px_-4px_rgba(26,27,35,0.06)] flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div id="summary-avatar" class="w-11 h-11 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">YA</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Yangi a&#39;zo</span>
+                  <h2 id="summary-name" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Yangi a&#39;zo</h2>
+                </div>
+              </div>
+              <span id="summary-status-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="whitespace-nowrap inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">To&#39;lanadi</span>
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-2 p-gutter-md rounded-md bg-light-surface-container-low">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Telefon</span>
+                <span id="summary-phone" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">+998 -- --- -- --</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Amal qilish muddati</span>
+                <span id="summary-period" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">20.12.2026 — 20.01.2027</span>
+              </div>
+              <div class="h-px bg-light-surface-container my-1"></div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Jami to&#39;lov</span>
+                <span id="summary-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">0 so&#39;m</span>
+              </div>
+            </div>
+
+            <!-- Validation Error Banner (hidden until invalid submit) -->
+            <div id="register-error-banner" hidden role="alert" class="p-3 rounded-md bg-light-error-container text-light-on-error-container font-label text-label-sm">
+              Iltimos, barcha majburiy maydonlarni to&#39;ldiring.
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col gap-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <button id="submit-member-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+                <span data-design-text-token="label-lg">A&#39;zo qo&#39;shish</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="../membership-payments-status/MembershipPaymentsStatus.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container-low text-light-primary px-6 py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Bekor qilish</span>
+              </a>
+            </div>
+
+            <!-- Confirmation Banner (hidden until submitted) -->
+            <div id="register-success-banner" hidden class="p-3.5 rounded-md bg-success-container text-on-success-container flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md">A&#39;zo qo&#39;shildi!</span>
+                <span id="register-success-text" data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">A&#39;zolar bazasiga saqlandi</span>
+                <a id="view-directory-link" href="../membership-payments-status/MembershipPaymentsStatus.html#azolar" class="font-label text-label-sm underline mt-1">A&#39;zolar bazasida ko&#39;rish →</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </form>
+    </main>
+  </div>
+
+  <!-- Feedback Modal (Errors & Confirmations) -->
+  <div id="feedback-modal" hidden role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title" class="fixed inset-0 z-50 bg-light-scrim/50 backdrop-blur-xs flex items-center justify-center p-gutter-md">
+    <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_20px_56px_-12px_rgba(26,27,35,0.24)] w-full max-w-md flex flex-col gap-gutter-md">
+      <div class="flex flex-col items-center text-center gap-gutter-sm pt-1">
+        <div id="feedback-modal-icon-wrap" class="w-14 h-14 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+          <span id="feedback-modal-icon" class="material-symbols-outlined text-[28px]" aria-hidden="true">error</span>
+        </div>
+        <span id="feedback-modal-pill" data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 rounded-full bg-light-error-container text-light-on-error-container px-3 py-1 font-label text-label-sm">Xatolik</span>
+        <h2 id="feedback-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">Xatolik</h2>
+        <p id="feedback-modal-message" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Xabar matni</p>
+      </div>
+
+      <div id="feedback-modal-details" hidden class="p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-2.5"></div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <a id="feedback-modal-link" hidden href="../membership-payments-status/MembershipPaymentsStatus.html#azolar" class="w-full inline-flex items-center justify-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">A&#39;zolar bazasida ko&#39;rish</span>
+        </a>
+        <button id="feedback-modal-close-btn" type="button" class="w-full inline-flex items-center justify-center rounded-full bg-light-surface-container-low text-light-primary px-6 py-3 font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Tushunarli</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const nameInput = document.getElementById('member-name-input');
+      const phoneInput = document.getElementById('member-phone-input');
+      const amountInput = document.getElementById('member-amount-input');
+      const startDateInput = document.getElementById('start-date-input');
+      const summaryAvatar = document.getElementById('summary-avatar').querySelector('span');
+      const summaryName = document.getElementById('summary-name');
+      const summaryPhone = document.getElementById('summary-phone');
+      const summaryPeriod = document.getElementById('summary-period');
+      const summaryTotal = document.getElementById('summary-total');
+      const summaryBadge = document.getElementById('summary-status-badge');
+      const successBanner = document.getElementById('register-success-banner');
+      const successText = document.getElementById('register-success-text');
+      const form = document.getElementById('register-member-form');
+
+      const genderBtns = Array.from(document.querySelectorAll('.gender-btn'));
+
+      let selectedPlan = '1 oylik obuna';
+      let selectedPrice = 0;
+      let selectedMethod = 'Naqd pul';
+
+      function formatSum(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+      }
+
+      function formatUzDate(dateObj) {
+        const d = String(dateObj.getDate()).padStart(2, '0');
+        const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+        const y = dateObj.getFullYear();
+        return d + '.' + m + '.' + y;
+      }
+
+      function updatePeriod() {
+        const val = startDateInput.value;
+        if (!val) return;
+        const start = new Date(val + 'T00:00:00');
+        const end = new Date(start);
+        end.setMonth(end.getMonth() + 1);
+        summaryPeriod.textContent = formatUzDate(start) + ' — ' + formatUzDate(end);
+      }
+
+      nameInput.addEventListener('input', () => {
+        const val = nameInput.value.trim() || "Yangi a'zo";
+        summaryName.textContent = val;
+        const parts = val.split(/\s+/);
+        const initials = ((parts[0]?.[0] || '') + (parts[1]?.[0] || parts[0]?.[1] || '')).toUpperCase();
+        summaryAvatar.textContent = initials || 'YA';
+      });
+
+      phoneInput.addEventListener('input', () => {
+        summaryPhone.textContent = phoneInput.value.trim() || '+998 -- --- -- --';
+      });
+
+      function parseAmountDigits(str) {
+        const digits = String(str || '').replace(/[^0-9]/g, '');
+        return digits ? Number(digits) : 0;
+      }
+
+      function formatAmountInput(num) {
+        return num > 0 ? String(num).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') : '';
+      }
+
+      if (amountInput) {
+        amountInput.addEventListener('input', () => {
+          const val = parseAmountDigits(amountInput.value);
+          amountInput.value = formatAmountInput(val);
+          selectedPrice = val;
+          summaryTotal.textContent = formatSum(selectedPrice);
+        });
+      }
+
+      startDateInput.addEventListener('change', updatePeriod);
+
+      genderBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          genderBtns.forEach((b) => {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('text-light-on-surface-variant');
+          });
+          btn.classList.remove('text-light-on-surface-variant');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      const sidebarMemberCountSpan = document.querySelector('#sidebar-member-count span');
+      const newMemberIdBadge = document.getElementById('new-member-id-badge');
+      const STORAGE_KEY = 'pulse_arena_app_v1';
+
+      function syncAddScreenBadges() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const state = JSON.parse(raw);
+          if (sidebarMemberCountSpan && Array.isArray(state.members)) {
+            sidebarMemberCountSpan.textContent = String(state.members.length);
+          }
+          if (newMemberIdBadge && state.nextNum) {
+            newMemberIdBadge.textContent = 'PA-' + state.nextNum;
+          }
+        } catch (err) {}
+      }
+      syncAddScreenBadges();
+
+      const submitBtn = document.getElementById('submit-member-btn');
+      const errorBanner = document.getElementById('register-error-banner');
+      const viewDirectoryLink = document.getElementById('view-directory-link');
+      let fallbackState = { members: [], receipts: [], nextNum: 1105 };
+      const syncChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('pulse_arena_sync') : null;
+
+      [nameInput, phoneInput, amountInput, startDateInput].forEach((inp) => {
+        if (!inp) return;
+        const clearErr = () => {
+          const target = inp === amountInput ? inp.parentElement : inp;
+          if (target) target.classList.remove('ring-2', 'ring-light-error');
+          if (errorBanner) errorBanner.hidden = true;
+        };
+        inp.addEventListener('input', clearErr);
+        inp.addEventListener('change', clearErr);
+      });
+
+      const feedbackModal = document.getElementById('feedback-modal');
+      const feedbackIconWrap = document.getElementById('feedback-modal-icon-wrap');
+      const feedbackIcon = document.getElementById('feedback-modal-icon');
+      const feedbackPill = document.getElementById('feedback-modal-pill');
+      const feedbackTitle = document.getElementById('feedback-modal-title');
+      const feedbackMessage = document.getElementById('feedback-modal-message');
+      const feedbackDetails = document.getElementById('feedback-modal-details');
+      const feedbackLink = document.getElementById('feedback-modal-link');
+      const feedbackCloseBtn = document.getElementById('feedback-modal-close-btn');
+
+      function closeFeedbackModal() {
+        if (feedbackModal) feedbackModal.hidden = true;
+      }
+
+      function showFeedbackModal({ type, title, message, details, directoryHref }) {
+        if (!feedbackModal) return;
+        const isSuccess = type === 'success';
+        if (feedbackIconWrap) {
+          feedbackIconWrap.className = isSuccess
+            ? 'w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0'
+            : 'w-14 h-14 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0';
+        }
+        if (feedbackIcon) {
+          feedbackIcon.textContent = isSuccess ? 'check_circle' : 'error';
+        }
+        if (feedbackPill) {
+          feedbackPill.className = isSuccess
+            ? 'inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm'
+            : 'inline-flex items-center gap-1.5 rounded-full bg-light-error-container text-light-on-error-container px-3 py-1 font-label text-label-sm';
+          feedbackPill.textContent = isSuccess ? 'Muvaffaqiyatli' : 'Diqqat • Xatolik';
+        }
+        if (feedbackTitle) feedbackTitle.textContent = title;
+        if (feedbackMessage) feedbackMessage.textContent = message;
+        if (feedbackDetails) {
+          if (Array.isArray(details) && details.length > 0) {
+            feedbackDetails.innerHTML = details.map((item) => {
+              const valCls = item.highlight
+                ? 'font-headline text-title-md text-light-primary tabular-nums'
+                : (item.mono ? 'font-mono text-mono-md text-light-on-surface tabular-nums' : 'font-label text-label-md text-light-on-surface tabular-nums');
+              return '<div class="flex items-center justify-between gap-gutter-sm">'
+                + '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">' + item.label + '</span>'
+                + '<span class="' + valCls + '">' + item.value + '</span>'
+                + '</div>';
+            }).join('');
+            feedbackDetails.hidden = false;
+          } else {
+            feedbackDetails.innerHTML = '';
+            feedbackDetails.hidden = true;
+          }
+        }
+        if (feedbackLink) {
+          if (directoryHref) {
+            feedbackLink.href = directoryHref;
+            feedbackLink.hidden = false;
+          } else {
+            feedbackLink.hidden = true;
+          }
+        }
+        feedbackModal.hidden = false;
+      }
+
+      if (feedbackCloseBtn) feedbackCloseBtn.addEventListener('click', closeFeedbackModal);
+      if (feedbackModal) {
+        feedbackModal.addEventListener('click', (e) => {
+          if (e.target === feedbackModal) closeFeedbackModal();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && feedbackModal && !feedbackModal.hidden) {
+          closeFeedbackModal();
+        }
+      });
+
+      function normalizeName(str) {
+        return String(str || '').toLowerCase().replace(/\s+/g, ' ').trim();
+      }
+      function normalizePhoneDigits(str) {
+        return String(str || '').replace(/[^0-9]/g, '');
+      }
+
+      function handleSaveMember() {
+        const name = nameInput.value.trim();
+        const phone = phoneInput.value.trim();
+        const amountVal = parseAmountDigits(amountInput ? amountInput.value : '');
+        const startDate = startDateInput.value.trim();
+
+        const missingFields = [];
+        if (!name) missingFields.push(nameInput);
+        if (!phone) missingFields.push(phoneInput);
+        if (!amountVal || amountVal <= 0) missingFields.push(amountInput);
+        if (!startDate) missingFields.push(startDateInput);
+
+        if (missingFields.length > 0) {
+          missingFields.forEach((inp) => {
+            const target = inp === amountInput ? inp.parentElement : inp;
+            if (target) target.classList.add('ring-2', 'ring-light-error');
+          });
+          if (errorBanner) errorBanner.hidden = true;
+          if (successBanner) successBanner.hidden = true;
+          showFeedbackModal({
+            type: 'error',
+            title: "Maydonlar to'ldirilmagan",
+            message: "Iltimos, ism-familiya, telefon raqami va to'lov summasini kiriting."
+          });
+          if (missingFields[0]) missingFields[0].focus();
+          return;
+        }
+        selectedPrice = amountVal;
+        if (errorBanner) errorBanner.hidden = true;
+
+        let state = fallbackState;
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) state = JSON.parse(raw);
+        } catch (err) {
+          try {
+            if (window.name && window.name.indexOf('PULSE_ARENA:') === 0) {
+              state = JSON.parse(window.name.slice('PULSE_ARENA:'.length));
+            }
+          } catch (e2) {}
+        }
+
+        state.members = Array.isArray(state.members) ? state.members : [];
+        const normName = normalizeName(name);
+        const normPhone = normalizePhoneDigits(phone);
+        const duplicate = state.members.find((m) => {
+          const sameName = normalizeName(m.name) === normName;
+          const mDigits = normalizePhoneDigits(m.phone);
+          const samePhone = normPhone.length >= 7 && mDigits.length >= 7 && mDigits === normPhone;
+          return sameName || samePhone;
+        });
+
+        if (duplicate) {
+          nameInput.classList.add('ring-2', 'ring-light-error');
+          showFeedbackModal({
+            type: 'error',
+            title: 'Allaqachon kiritilgan',
+            message: duplicate.name + " allaqachon a'zolar bazasiga kiritilgan!"
+          });
+          return;
+        }
+
+        const checkNum = Math.floor(8501 + Math.random() * 400);
+        const periodParts = (summaryPeriod.textContent || '').split('—');
+        const expiry = periodParts[1] ? periodParts[1].trim() : '20.01.2027';
+
+        const num = state.nextNum || 1105;
+        const newId = 'PA-' + num;
+        state.nextNum = num + 1;
+        const newMemberObj = {
+          id: newId,
+          name,
+          phone,
+          plan: selectedPlan,
+          price: selectedPrice,
+          status: 'active',
+          statusLabel: 'Faol',
+          expiry
+        };
+        state.members.unshift(newMemberObj);
+
+        state.receipts = state.receipts || [];
+        state.receipts.unshift({
+          checkId: '#CHK-' + checkNum,
+          memberName: name,
+          method: selectedMethod,
+          amount: formatSum(selectedPrice),
+          time: '20.12.2026 • Hozir'
+        });
+        fallbackState = state;
+
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {}
+        try {
+          window.name = 'PULSE_ARENA:' + JSON.stringify(state);
+        } catch (err) {}
+        try {
+          if (syncChannel) syncChannel.postMessage({ type: 'state_updated', state });
+        } catch (err) {}
+
+        if (sidebarMemberCountSpan) sidebarMemberCountSpan.textContent = String(state.members.length);
+        const directoryHref = '../membership-payments-status/MembershipPaymentsStatus.html?added=' + encodeURIComponent(JSON.stringify(newMemberObj)) + '#azolar';
+        if (viewDirectoryLink) viewDirectoryLink.href = directoryHref;
+
+        if (successBanner) successBanner.hidden = true;
+        showFeedbackModal({
+          type: 'success',
+          title: "A'zo qo'shildi!",
+          message: "Yangi klub a'zosi muvaffaqiyatli ro'yxatga olindi.",
+          details: [
+            { label: "A'zo", value: name },
+            { label: 'Telefon', value: phone, mono: true },
+            { label: 'Muddat', value: expiry + ' gacha' },
+            { label: "To'langan summa", value: formatSum(selectedPrice), highlight: true }
+          ],
+          directoryHref
+        });
+
+        nameInput.value = '';
+        phoneInput.value = '';
+        if (amountInput) amountInput.value = '';
+        selectedPrice = 0;
+        summaryName.textContent = "Yangi a'zo";
+        summaryAvatar.textContent = 'YA';
+        summaryPhone.textContent = '+998 -- --- -- --';
+        summaryTotal.textContent = formatSum(0);
+      }
+
+      if (submitBtn) {
+        submitBtn.addEventListener('click', handleSaveMember);
+      }
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        handleSaveMember();
+      });
+    })();
+  </script>
+
+
+</body></html>

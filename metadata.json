@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Arena",
+  "description": "Sport zali a'zoliklari, to'lovlar holati va tezkor kassa boshqaruvi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

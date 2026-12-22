@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Pulse Arena</string>
+    <string name="brand_subtitle">Kassa va boshqaruv</string>
+    <string name="nav_payments">To\'lovlar holati</string>
+    <string name="nav_members">A\'zolar bazasi</string>
+    <string name="nav_payments_short">To\'lovlar</string>
+    <string name="nav_members_short">A\'zolar</string>
+
+    <string name="page_title_payments">A\'zolik va to\'lovlar holati</string>
+    <string name="page_subtitle_branch">%1$s • Asosiy filial kassasi</string>
+    <string name="page_title_members">A\'zolar bazasi</string>
+    <string name="page_subtitle_members">Ro\'yxatdan o\'tgan barcha klub a\'zolari</string>
+
+    <string name="action_remove_member">Mijozni olib tashlash</string>
+    <string name="action_remove_short">O\'chirish</string>
+    <string name="action_add_member">Odam qo\'shish</string>
+    <string name="action_add_member_full">Yangi a\'zo qo\'shish</string>
+    <string name="action_confirm_payment">To\'lovni qabul qilish</string>
+    <string name="action_print_receipt">Chekni chop etish</string>
+    <string name="action_receipts_history">Kengaytirilgan to\'lov sahifasi</string>
+    <string name="action_pay">To\'lov</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_understood">Tushunarli</string>
+    <string name="action_view_directory">A\'zolar bazasida ko\'rish</string>
+    <string name="action_back_to_payments">To\'lovlar holatiga qaytish</string>
+    <string name="action_share_receipt">Chekni ulashish</string>
+
+    <string name="kpi_revenue_title">Oylik tushum (%1$s)</string>
+    <string name="kpi_revenue_sub">%1$d ta a\'zodan %2$d tasi to\'lagan</string>
+    <string name="kpi_active_title">Faol a\'zolar</string>
+    <string name="kpi_active_sub">%1$d%% jami %2$d a\'zodan</string>
+    <string name="kpi_expiring_title">Muddati tugayotganlar</string>
+    <string name="kpi_expiring_sub_default">Yaqin 3 kun ichida</string>
+    <string name="kpi_overdue_title">Muddati o\'tgan to\'lovlar</string>
+    <string name="kpi_overdue_sub_default">Qarzdorlik yo\'q</string>
+    <string name="kpi_members_count">%1$d nafar</string>
+    <string name="kpi_waiting_sum">%1$s kutilmoqda</string>
+
+    <string name="search_member_hint">Ism yoki telefon...</string>
+    <string name="search_directory_hint">A\'zo ismi yoki telefon...</string>
+    <string name="filter_all">Barchasi</string>
+    <string name="filter_overdue">Muddati o\'tgan</string>
+    <string name="filter_expiring">Tugamoqda</string>
+    <string name="filter_active">Faol</string>
+
+    <string name="col_member">A\'zo</string>
+    <string name="col_phone">Telefon</string>
+    <string name="col_plan">Obuna</string>
+    <string name="col_amount">Summa</string>
+    <string name="col_expiry">Muddat</string>
+    <string name="col_status">Holat</string>
+    <string name="col_action">Amal</string>
+
+    <string name="status_active">Faol</string>
+    <string name="status_expiring">Muddati tugayapti</string>
+    <string name="status_overdue">Muddati o\'tgan</string>
+    <string name="status_waiting">Kutilmoqda</string>
+    <string name="status_empty">Bo\'sh</string>
+    <string name="status_will_pay">To\'lanadi</string>
+
+    <string name="empty_members_title">Hozircha mijozlar yo\'q</string>
+    <string name="empty_members_desc">Yangi mijoz qo\'shish uchun «Odam qo\'shish» tugmasini bosing</string>
+    <string name="empty_filtered_title">A\'zo topilmadi</string>
+    <string name="empty_filtered_desc">Qidiruv so\'zi yoki filtrni o\'zgartirib ko\'ring</string>
+    <string name="empty_directory_desc">Hozircha ro\'yxatda a\'zolar yo\'q</string>
+    <string name="empty_receipts_desc">Hozircha to\'lov cheklari mavjud emas</string>
+
+    <string name="table_count_label">%1$d ta a\'zo ko\'rsatilmoqda</string>
+    <string name="table_footer_hint">Qatorni tanlab kassada to\'lov qabul qiling</string>
+
+    <string name="cashier_eyebrow">TEZKOR KASSA</string>
+    <string name="cashier_no_member">A\'zo tanlanmagan</string>
+    <string name="cashier_select_hint">Ro\'yxatdan a\'zo tanlang</string>
+    <string name="label_payment_amount">To\'lov summasi</string>
+    <string name="hint_amount_example">Masalan: 450 000</string>
+    <string name="currency_som">so\'m</string>
+    <string name="label_validity_period">Amal qilish muddati</string>
+    <string name="label_total_payment">Jami to\'lov</string>
+
+    <string name="directory_title">Barcha ro\'yxatdan o\'tgan a\'zolar</string>
+    <string name="directory_subtitle">A\'zo kartasini tanlab to\'lovlar oynasiga o\'tishingiz mumkin</string>
+
+    <string name="add_member_title">Yangi a\'zo qo\'shish</string>
+    <string name="add_member_subtitle">Klub a\'zosini ro\'yxatga olish va birinchi oylik obunani rasmiylashtirish</string>
+    <string name="section_personal_info">Shaxsiy ma\'lumotlar</string>
+    <string name="label_required_fields">Majburiy maydonlar</string>
+    <string name="label_full_name">To\'liq ism-familiya</string>
+    <string name="hint_full_name">Ism va familiyani kiriting</string>
+    <string name="label_phone">Telefon raqami</string>
+    <string name="hint_phone">+998 90 123-45-67</string>
+    <string name="placeholder_phone">+998 -- --- -- --</string>
+    <string name="label_gender">Jinsi</string>
+    <string name="gender_male">Erkak</string>
+    <string name="gender_female">Ayol</string>
+    <string name="plan_monthly">1 oylik obuna</string>
+    <string name="section_start_date">Boshlanish sanasi</string>
+    <string name="label_start_date">Obuna boshlanish sanasi</string>
+    <string name="summary_new_member">Yangi a\'zo</string>
+    <string name="action_save_member">A\'zo qo\'shish</string>
+
+    <string name="receipts_title">To\'lovlar tarixi va kassa cheklari</string>
+    <string name="receipts_subtitle">Barcha qabul qilingan to\'lovlar va berilgan cheklar</string>
+
+    <string name="feedback_pill_success">Muvaffaqiyatli</string>
+    <string name="feedback_pill_error">Diqqat • Xatolik</string>
+    <string name="feedback_missing_fields_title">Maydonlar to\'ldirilmagan</string>
+    <string name="feedback_missing_fields_msg">Iltimos, ism-familiya, telefon raqami va to\'lov summasini kiriting.</string>
+    <string name="feedback_duplicate_title">Allaqachon kiritilgan</string>
+    <string name="feedback_duplicate_msg">%1$s allaqachon a\'zolar bazasiga kiritilgan!</string>
+    <string name="feedback_member_added_title">A\'zo qo\'shildi!</string>
+    <string name="feedback_member_added_msg">Yangi klub a\'zosi muvaffaqiyatli ro\'yxatga olindi.</string>
+    <string name="feedback_member_removed_title">A\'zo olib tashlandi</string>
+    <string name="feedback_member_removed_msg">%1$s ro\'yxatdan olib tashlandi.</string>
+    <string name="feedback_no_member_title">A\'zo tanlanmagan</string>
+    <string name="feedback_no_member_msg">To\'lovni tasdiqlash uchun avval ro\'yxatdan a\'zo tanlang.</string>
+    <string name="feedback_no_amount_title">Summa kiritilmagan</string>
+    <string name="feedback_no_amount_msg">Iltimos, to\'lov summasini kiriting.</string>
+    <string name="feedback_payment_ok_title">To\'lov tasdiqlandi!</string>
+    <string name="feedback_payment_ok_msg">Obuna faollashtirildi va kassa cheki rasmiylashtirildi.</string>
+    <string name="feedback_receipt_sent_title">Chek yuborildi</string>
+    <string name="feedback_receipt_sent_msg">Chek chop etishga yuborildi • %1$s (%2$s)</string>
+    <string name="detail_check_number">Chek raqami</string>
+    <string name="detail_paid_amount">To\'langan summa</string>
+    <string name="detail_until_suffix">%1$s gacha</string>
+    <string name="payment_method_cash">Naqd pul</string>
+</resources>
